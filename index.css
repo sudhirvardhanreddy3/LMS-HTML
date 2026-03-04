@@ -1,0 +1,2681 @@
+.repaymentschedule-container1 {
+  width: 100%;
+  display: flex;
+  overflow: auto;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-repaymentschedule-elm {
+  width: 100%;
+  height: 1024px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  background-color: rgba(251, 251, 254, 1);
+}
+ 
+.repaymentschedule-thq-frame1171277172-elm {
+  gap: 71px;
+  top: 127px;
+  left: 417px;
+  width: 958px;
+  height: 899px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-frame1171277171-elm {
+  gap: 48px;
+  height: 708px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm100 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 24px;
+  align-self: stretch;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277169-elm {
+  gap: 32px;
+  width: 924px;
+  display: flex;
+  align-items: flex-end;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-frame1171277147-elm {
+  gap: 32px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-end;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-frame1171277143-elm {
+  gap: 36px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-line-of-business-elm10 {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm101 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm10 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-text-elm102 {
+  top: 12px;
+  left: 8px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 25px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-line-of-business-elm11 {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm103 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm11 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-text-elm104 {
+  top: 12px;
+  left: 8px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 25px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-repayment-frequency-elm {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm105 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm12 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-text-elm106 {
+  top: 12px;
+  left: 8px;
+  color: rgba(178, 178, 178, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 25px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171276924-elm1 {
+  top: 0px;
+  left: 232px;
+  width: 52px;
+  height: 48px;
+  position: absolute;
+}
+ 
+.repaymentschedule-thq-frame1171277144-elm {
+  gap: 36px;
+  display: flex;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-line-of-business-elm12 {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm107 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm13 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-line-of-business-elm13 {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm108 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm14 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-line-of-business-elm14 {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm109 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm15 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-frame1171277145-elm {
+  gap: 36px;
+  display: flex;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-line-of-business-elm15 {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm110 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm16 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-text-elm111 {
+  top: 12px;
+  left: 8px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 25px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-uilcalender-elm1 {
+  top: 16px;
+  left: 252px;
+  width: 16px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.repaymentschedule-thq-line-of-business-elm16 {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm112 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm17 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-text-elm113 {
+  top: 12px;
+  left: 8px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 25px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-uilcalender-elm2 {
+  top: 16px;
+  left: 252px;
+  width: 16px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.repaymentschedule-thq-line-of-business-elm17 {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm114 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm18 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-frame1171277146-elm {
+  gap: 36px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-line-of-business-elm18 {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm115 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm19 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-rounding-off-elm {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm116 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm20 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-text-elm117 {
+  top: 12px;
+  left: 8px;
+  color: rgba(178, 178, 178, 1);
+  height: auto;
+  position: absolute;
+  font-size: 12px;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 25px;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171276924-elm2 {
+  top: 0px;
+  left: 232px;
+  width: 52px;
+  height: 48px;
+  position: absolute;
+}
+ 
+.repaymentschedule-thq-line-of-business-elm19 {
+  gap: 6px;
+  width: 284px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm118 {
+  color: rgba(27, 27, 27, 1);
+  height: auto;
+  font-size: 14px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component9-elm21 {
+  gap: 10px;
+  width: 284px;
+  height: 48px;
+  display: flex;
+  padding: 11px 25px;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.05000000074505806) ;
+  align-items: flex-start;
+  border-color: rgba(203, 213, 225, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-frame1171277125-elm {
+  width: 289px;
+  height: 42px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 18px;
+  background-color: rgba(244, 129, 32, 1);
+}
+ 
+.repaymentschedule-thq-text-elm119 {
+  top: 11px;
+  left: 26px;
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  position: absolute;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277170-elm {
+  gap: 68px;
+  height: 584px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-end;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-frame1171277139-elm {
+  display: flex;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-frame1171277127-elm {
+  width: 958px;
+  height: 61px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  border-radius: 18px 18px 0 0;
+  background-color: rgba(228, 224, 233, 1);
+}
+ 
+.repaymentschedule-thq-frame1171277128-elm {
+  gap: 54px;
+  top: 22px;
+  left: 40px;
+  width: 882px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-text-elm120 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm121 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm122 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm123 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm124 {
+  color: rgba(0, 0, 0, 1);
+  width: 62px;
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm125 {
+  color: rgba(0, 0, 0, 1);
+  width: 30px;
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm126 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277129-elm {
+  width: 958px;
+  height: 42px;
+  display: flex;
+  z-index: 1;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-text-elm127 {
+  top: 13px;
+  left: 40px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm128 {
+  top: 12px;
+  left: 150px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm129 {
+  top: 12px;
+  left: 276px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm130 {
+  top: 12px;
+  left: 469px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm131 {
+  top: 12px;
+  left: 707px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm132 {
+  top: 12px;
+  left: 792px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm133 {
+  top: 12px;
+  left: 591px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277130-elm {
+  width: 958px;
+  height: 42px;
+  display: flex;
+  z-index: 2;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-color: rgba(228, 224, 233, 1);
+}
+ 
+.repaymentschedule-thq-text-elm134 {
+  top: 13px;
+  left: 40px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm135 {
+  top: 12px;
+  left: 150px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm136 {
+  top: 12px;
+  left: 276px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm137 {
+  top: 12px;
+  left: 469px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm138 {
+  top: 12px;
+  left: 707px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm139 {
+  top: 12px;
+  left: 792px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm140 {
+  top: 12px;
+  left: 591px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277131-elm {
+  width: 958px;
+  height: 42px;
+  display: flex;
+  z-index: 3;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-text-elm141 {
+  top: 13px;
+  left: 40px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm142 {
+  top: 12px;
+  left: 150px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm143 {
+  top: 12px;
+  left: 276px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm144 {
+  top: 12px;
+  left: 469px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm145 {
+  top: 12px;
+  left: 707px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm146 {
+  top: 12px;
+  left: 792px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm147 {
+  top: 12px;
+  left: 591px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277132-elm {
+  width: 958px;
+  height: 42px;
+  display: flex;
+  z-index: 4;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-color: rgba(228, 224, 233, 1);
+}
+ 
+.repaymentschedule-thq-text-elm148 {
+  top: 13px;
+  left: 40px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm149 {
+  top: 12px;
+  left: 150px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm150 {
+  top: 12px;
+  left: 276px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm151 {
+  top: 12px;
+  left: 469px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm152 {
+  top: 12px;
+  left: 707px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm153 {
+  top: 12px;
+  left: 792px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm154 {
+  top: 12px;
+  left: 591px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277133-elm {
+  width: 958px;
+  height: 42px;
+  display: flex;
+  z-index: 5;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-text-elm155 {
+  top: 13px;
+  left: 40px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm156 {
+  top: 12px;
+  left: 150px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm157 {
+  top: 12px;
+  left: 276px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm158 {
+  top: 12px;
+  left: 469px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm159 {
+  top: 12px;
+  left: 707px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm160 {
+  top: 12px;
+  left: 792px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm161 {
+  top: 12px;
+  left: 591px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277134-elm {
+  width: 958px;
+  height: 42px;
+  display: flex;
+  z-index: 6;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-color: rgba(228, 224, 233, 1);
+}
+ 
+.repaymentschedule-thq-text-elm162 {
+  top: 13px;
+  left: 40px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm163 {
+  top: 12px;
+  left: 150px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm164 {
+  top: 12px;
+  left: 276px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm165 {
+  top: 12px;
+  left: 469px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm166 {
+  top: 12px;
+  left: 707px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm167 {
+  top: 12px;
+  left: 792px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm168 {
+  top: 12px;
+  left: 591px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277135-elm {
+  width: 958px;
+  height: 42px;
+  display: flex;
+  z-index: 7;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-text-elm169 {
+  top: 13px;
+  left: 40px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm170 {
+  top: 12px;
+  left: 150px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm171 {
+  top: 12px;
+  left: 276px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm172 {
+  top: 12px;
+  left: 469px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm173 {
+  top: 12px;
+  left: 707px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm174 {
+  top: 12px;
+  left: 792px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm175 {
+  top: 12px;
+  left: 591px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277136-elm {
+  width: 958px;
+  height: 42px;
+  display: flex;
+  z-index: 8;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-color: rgba(228, 224, 233, 1);
+}
+ 
+.repaymentschedule-thq-text-elm176 {
+  top: 13px;
+  left: 40px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm177 {
+  top: 12px;
+  left: 150px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm178 {
+  top: 12px;
+  left: 276px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm179 {
+  top: 12px;
+  left: 469px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm180 {
+  top: 12px;
+  left: 707px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm181 {
+  top: 12px;
+  left: 792px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm182 {
+  top: 12px;
+  left: 591px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277137-elm {
+  width: 958px;
+  height: 42px;
+  display: flex;
+  z-index: 9;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-text-elm183 {
+  top: 13px;
+  left: 40px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm184 {
+  top: 12px;
+  left: 150px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm185 {
+  top: 12px;
+  left: 276px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm186 {
+  top: 12px;
+  left: 469px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm187 {
+  top: 12px;
+  left: 707px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm188 {
+  top: 12px;
+  left: 792px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm189 {
+  top: 12px;
+  left: 591px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277138-elm {
+  width: 958px;
+  height: 42px;
+  display: flex;
+  z-index: 10;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  align-items: flex-start;
+  background-color: rgba(228, 224, 233, 1);
+}
+ 
+.repaymentschedule-thq-text-elm190 {
+  top: 13px;
+  left: 40px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm191 {
+  top: 12px;
+  left: 150px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm192 {
+  top: 12px;
+  left: 276px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm193 {
+  top: 12px;
+  left: 469px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm194 {
+  top: 12px;
+  left: 707px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm195 {
+  top: 12px;
+  left: 792px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-text-elm196 {
+  top: 12px;
+  left: 591px;
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  position: absolute;
+  font-size: 14px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277140-elm {
+  width: 9px;
+  height: 370px;
+  display: flex;
+  z-index: 11;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 24px;
+  background-color: rgba(179, 169, 169, 1);
+}
+ 
+.repaymentschedule-thq-frame1171277151-elm {
+  gap: 15px;
+  display: flex;
+  align-items: center;
+}
+ 
+.repaymentschedule-thq-frame1171277141-elm {
+  width: 168px;
+  height: 35px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  box-sizing: content-box;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(238, 238, 238, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 18px;
+}
+ 
+.repaymentschedule-thq-frame1171277142-elm1 {
+  gap: 7px;
+  top: 8px;
+  left: 15px;
+  width: 138px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+}
+ 
+.repaymentschedule-thq-text-elm197 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171277150-elm {
+  width: 168px;
+  height: 35px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  box-sizing: content-box;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-color: rgba(238, 238, 238, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 18px;
+}
+ 
+.repaymentschedule-thq-frame1171277142-elm2 {
+  gap: 7px;
+  top: 8px;
+  left: 15px;
+  width: 138px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+}
+ 
+.repaymentschedule-thq-text-elm198 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 16px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-frame1171276688-elm {
+  top: 0px;
+  left: 0px;
+  width: 1500px;
+  height: 85px;
+  display: flex;
+  position: absolute;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.15000000596046448) ;
+  align-items: flex-start;
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-frame1171276776-elm {
+  gap: 24px;
+  top: 10px;
+  left: 1194px;
+  width: 264px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-profile-elm {
+  width: 264px;
+  height: 64px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-rectangle24-elm {
+  top: 0px;
+  left: 0px;
+  width: 264px;
+  height: 64px;
+  position: absolute;
+  border-radius: 12px;
+}
+ 
+.repaymentschedule-thq-frame242-elm {
+  gap: 40px;
+  top: 4px;
+  left: 6px;
+  width: 347px;
+  height: 56px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-frame1171276777-elm {
+  gap: 40px;
+  top: 0px;
+  left: 0px;
+  width: 347px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-frame240-elm {
+  gap: 16px;
+  display: flex;
+  align-items: center;
+}
+ 
+.repaymentschedule-thq-ellipse6-elm {
+  width: 56px;
+  height: 56px;
+  box-sizing: content-box;
+}
+ 
+.repaymentschedule-thq-frame105-elm {
+  gap: 2px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-text-elm199 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  text-align: left;
+  line-height: normal;
+}
+ 
+.repaymentschedule-thq-frame243-elm {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-polygon1-elm {
+  top: 0px;
+  left: 0px;
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  box-sizing: content-box;
+}
+ 
+.repaymentschedule-thq-polygon2-elm {
+  top: 33px;
+  left: 33px;
+  width: 26px;
+  height: 26px;
+  position: absolute;
+  box-sizing: content-box;
+}
+ 
+.repaymentschedule-thq-frame244-elm {
+  gap: 2px;
+  top: 18px;
+  left: 12px;
+  width: 16px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+}
+ 
+.repaymentschedule-thq-ellipse32-elm {
+  width: 4px;
+  height: 4px;
+}
+ 
+.repaymentschedule-thq-ellipse33-elm {
+  width: 4px;
+  height: 4px;
+}
+ 
+.repaymentschedule-thq-ellipse34-elm {
+  width: 4px;
+  height: 4px;
+}
+ 
+.repaymentschedule-thq-component11-elm {
+  top: 88px;
+  left: 0px;
+  width: 375px;
+  height: 936px;
+  display: flex;
+  position: absolute;
+  box-shadow: 0px 4px 4px 0px rgba(188, 181, 208, 0.25) ;
+  box-sizing: content-box;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: 0 24px 24px 0;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-frame1171277118-elm {
+  gap: 34px;
+  top: 38px;
+  left: 16px;
+  width: 343px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.repaymentschedule-thq-component1-elm {
+  width: 343px;
+  height: 52px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 8px 8px 12px 0px rgba(244, 129, 32, 0.10000000149011612) ;
+  align-items: flex-start;
+  border-radius: 8px;
+  background-color: rgba(244, 129, 32, 1);
+}
+ 
+.repaymentschedule-thq-frame1171277119-elm {
+  gap: 12px;
+  top: 14px;
+  left: 23.5px;
+  width: 223px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+}
+ 
+.repaymentschedule-thq-hugeiconspayment02-elm {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-group-elm1 {
+  top: 4.499999523162842px;
+  left: 1.9999996423721313px;
+  width: 20.000001907348633px;
+  height: 15px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.repaymentschedule-thq-vector-elm1 {
+  top: 0px;
+  left: 0px;
+  width: 12px;
+  height: 9px;
+  position: absolute;
+}
+ 
+.repaymentschedule-thq-vector-elm2 {
+  top: 4px;
+  left: 3px;
+  width: 17px;
+  height: 11px;
+  position: absolute;
+}
+ 
+.repaymentschedule-thq-vector-elm3 {
+  top: 7.750000953674316px;
+  left: 9.750000953674316px;
+  width: 4px;
+  height: 4px;
+  position: absolute;
+}
+ 
+.repaymentschedule-thq-text-elm200 {
+  color: rgba(255, 255, 255, 1);
+  height: auto;
+  font-size: 18px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component2-elm {
+  width: 343px;
+  height: 52px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 8px 8px 12px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  box-sizing: content-box;
+  align-items: flex-start;
+  border-color: rgba(244, 129, 32, 1);
+  border-style: solid;
+  border-width: 0 0 2px;
+  border-radius: 8px;
+  background-color: rgba(255, 251, 251, 1);
+}
+ 
+.repaymentschedule-thq-frame1171277120-elm {
+  gap: 12px;
+  top: 14px;
+  left: 23px;
+  width: 178px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+}
+ 
+.repaymentschedule-thq-tdesignundertaketransaction-elm {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.repaymentschedule-thq-group-elm2 {
+  top: 1.9994924068450928px;
+  left: 0.9999996423721313px;
+  width: 20.99896812438965px;
+  height: 18.500507354736328px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.repaymentschedule-thq-vector-elm4 {
+  top: 0.0003377199172973633px;
+  left: 0px;
+  width: 21px;
+  height: 19px;
+  position: absolute;
+}
+ 
+.repaymentschedule-thq-text-elm201 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 18px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component3-elm {
+  width: 343px;
+  height: 52px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 8px 8px 12px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  box-sizing: content-box;
+  align-items: flex-start;
+  border-color: rgba(244, 129, 32, 1);
+  border-style: solid;
+  border-width: 0 0 2px;
+  border-radius: 8px;
+  background-color: rgba(255, 251, 252, 1);
+}
+ 
+.repaymentschedule-thq-frame1171277121-elm {
+  gap: 12px;
+  top: 14px;
+  left: 23.5px;
+  width: 139px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+}
+ 
+.repaymentschedule-thq-mditextaccount-elm {
+  width: 24px;
+  height: 24px;
+}
+ 
+.repaymentschedule-thq-text-elm202 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 18px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-component4-elm {
+  width: 343px;
+  height: 52px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-self: stretch;
+  box-shadow: 8px 8px 12px 0px rgba(0, 0, 0, 0.10000000149011612) ;
+  box-sizing: content-box;
+  align-items: flex-start;
+  border-color: rgba(244, 129, 32, 1);
+  border-style: solid;
+  border-width: 0 0 2px;
+  border-radius: 8px;
+  background-color: rgba(255, 251, 252, 1);
+}
+ 
+.repaymentschedule-thq-frame1171277122-elm {
+  gap: 11px;
+  top: 14px;
+  left: 24px;
+  width: 82px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+}
+ 
+.repaymentschedule-thq-ouigeneratecontent-elm {
+  width: 24px;
+  height: 24px;
+}
+ 
+.repaymentschedule-thq-text-elm203 {
+  color: rgba(0, 0, 0, 1);
+  height: auto;
+  font-size: 20px;
+  font-style: Medium;
+  text-align: left;
+  font-family: Inter;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.repaymentschedule-thq-expandicon-elm {
+  gap: 10px;
+  top: 170px;
+  left: 353px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  padding: 4px;
+  position: absolute;
+  box-sizing: content-box;
+  align-items: center;
+  flex-shrink: 0;
+  border-color: rgba(226, 232, 240, 1);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 99px;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 1);
+}
+ 
+.repaymentschedule-thq-icon-solidchevronleft-elm {
+  width: 16px;
+  height: 16px;
+}
+ 
+.repaymentschedule-link {
+  display: contents;
+}
+ 
+.repaymentschedule-container2 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.repaymentschedule-icon1 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.repaymentschedule-text {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
